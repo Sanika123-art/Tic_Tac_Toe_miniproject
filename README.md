@@ -1,1 +1,2 @@
-hello this is file
+This is mini project that i had done 
+
